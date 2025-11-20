@@ -124,15 +124,6 @@ These provide:
 - Automated translation of large texts.
 - Intelligent support for users via the assistant.
 
-### 2.10. Notifications
-
-- Requirement: *“Implement local and/or push notifications…”*  
-- Possible implementation:
-  - Use Expo Notifications.
-  - Trigger local notifications when:
-    - A translation process finishes.
-    - There are updates or reminders related to reading.
-
 ---
 
 ## 3. Environment Variables & Configuration
