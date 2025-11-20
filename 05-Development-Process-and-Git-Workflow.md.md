@@ -22,3 +22,18 @@ Typical flow:
    ```bash
    git checkout main
    git pull
+2. Create a feature branch:
+   ```bash
+   git checkout -b feature/translation-logic
+3. Implement changes, then:
+   ```bash
+   git add .
+   git commit -m "Implement initial PDF translation flow"
+   git push -u origin feature/translation-logic
+4. Open pull request (PR) from feature/translation-logic to main or dev.
+5. Review, test, and merge.
+
+## 2. Commit Practices
+
+- Use clear, descriptive messages:
+* feat: add document upload screen
