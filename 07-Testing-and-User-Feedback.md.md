@@ -1,12 +1,12 @@
 # 07 – Testing & User Feedback
 
-This page describes how **ProjectName** was (and will be) tested, both technically and with **real users**, as required by the course brief. It connects the app’s main flows (auth, library, viewer, translation, assistant, scanner, offline) with concrete test scenarios and feedback.
+This page describes how **Lektia** was (and will be) tested, both technically and with **real users**, as required by the course brief. It connects the app’s main flows (auth, library, viewer, translation, assistant, scanner, offline) with concrete test scenarios and feedback.
 
 ---
 
 ## 1. Testing Strategy
 
-Testing for ProjectName is divided into three main layers:
+Testing for Lektia is divided into three main layers:
 
 1. **Functional / Scenario-based testing**
    - End-to-end manual tests following real user flows:
