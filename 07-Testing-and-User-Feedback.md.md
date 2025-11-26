@@ -2,8 +2,6 @@
 
 This page describes how **ProjectName** was (and will be) tested, both technically and with **real users**, as required by the course brief. It connects the app’s main flows (auth, library, viewer, translation, assistant, scanner, offline) with concrete test scenarios and feedback.
 
-> Replace any placeholder values (dates, number of participants, devices) with your real data once tests are executed.
-
 ---
 
 ## 1. Testing Strategy
