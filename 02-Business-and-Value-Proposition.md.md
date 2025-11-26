@@ -2,11 +2,11 @@
 
 ## 1. Business Context
 
-> TODO: Replace with the actual business chosen (e.g., language academy, digital publisher, university reading center).
+> 
 
 Lektia is designed for:
 
-- **Business type:** e.g., Language academy / EdTech platform / Publishing house.
+- **Business type:** Language academy / EdTech platform / Publishing house.
 - **Primary target users:** Students, professionals or readers who need to work with content in multiple languages.
 - **Main problem:** Reading and working with documents in foreign languages is slow and uncomfortable on mobile devices, and existing solutions often break layout or lack educational support.
 
@@ -26,7 +26,7 @@ The business needs a solution that:
 
 ## 3. Solution Overview (MVP)
 
-ProjectName provides:
+Lektia provides:
 
 - A **mobile library** for managing documents.
 - A **translation pipeline** that preserves layout and images as much as possible.
