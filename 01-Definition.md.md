@@ -39,7 +39,7 @@ The project will be considered successful if:
 
 ## 2. User Stories
 
-> Note: Adjust the actor names and language if needed.
+> Note: Anonymous users
 
 ### 2.1. Authentication & Profile
 
