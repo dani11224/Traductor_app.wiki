@@ -2,7 +2,7 @@
 
 ## 1. Business Model Overview
 
-> TODO: Adapt to your final business model (subscription, licensing, freemium, etc.).
+> TODO: (subscription, licensing, freemium)
 
 Possible model:
 
