@@ -43,4 +43,3 @@ The final pitch (1 slide deck + live demo) will cover:
 5. **Business Model** – How the project can grow and sustain itself.
 6. **Ask** – What is needed (time, support, potential investment for scaling).
 
-> The slide deck (PowerPoint or similar) and demo will be prepared for the final presentation.
