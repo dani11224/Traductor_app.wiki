@@ -2,7 +2,7 @@
 
 ## 1. Business Model Overview
 
-> TODO: (subscription, licensing, freemium)
+> (subscription, licensing, freemium)
 
 Possible model:
 
