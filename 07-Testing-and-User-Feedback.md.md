@@ -32,10 +32,8 @@ Testing for Lektia is divided into three main layers:
 
 To reflect realistic conditions, tests are run on:
 
-- **Android Emulator**
-  - Example: Pixel 6 / Android 14 in Android Studio.
 - **Physical Devices**
-  - Android phone(s) (e.g., Samsung S24 FE and other mid-range devices).
+  - iOS phone(s) ( iPhone 13 and other devices).
 - **Backend & Services**
   - Supabase project (auth + Postgres + storage).
   - FastAPI server running locally or in a dev environment.
