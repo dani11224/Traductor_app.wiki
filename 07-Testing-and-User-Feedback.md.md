@@ -15,9 +15,8 @@ As required, the project includes **real user testing** with potential users of 
 
 ### 1.2. Participants
 
-> TODO: Fill in once testing is conducted.
 
-- Number of participants: e.g., 5–10.
+- Number of participants: e.g., 14.
 - Profiles: students, language learners, readers.
 
 ### 1.3. Test Scenarios
