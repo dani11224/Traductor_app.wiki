@@ -47,7 +47,7 @@ This section explains how a typical user interacts with the MVP and how each scr
 
 ## 2. Screen-by-Screen Details
 
-> TODO: Add specific props/state details per screen based on the final implementation.
+
 
 - **Auth Screens**
   - Validation, error messages, navigation after login.
