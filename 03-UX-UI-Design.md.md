@@ -70,5 +70,5 @@ Navigation must be:
 ## 5. Consistency Rules
 
 - All screens must follow the Figma layout as closely as possible.
-- Colors and component styles should be centralized in a theme file (e.g., `theme.ts`).
+- Colors and component styles should be centralized in a theme file ( `theme.ts`).
 - Iconography should be coherent (e.g., using Ionicons consistently).
